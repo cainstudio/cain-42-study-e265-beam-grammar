@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e265-beam-grammar-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e265-beam-grammar-2026-11-25/",
+   "decision_id": "fd_92d63b38facf492c809ce51d",
+   "ip_flagged": 0,
+   "merkle_root": "bc07c58a363c8820dde42ac962c8807c043cb6af3b7ee08e42b5c31abe3b6233",
+   "seal_label": "OMEGA-000000216",
+   "seal_number": 216,
+   "sealed_at": "2026-11-25T12:57:35Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e265_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e265.verify.v1\", \"checks\": 27, \"passed\": 27, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
